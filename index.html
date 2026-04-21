@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: white;
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        input {
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+            width: 70%;
+        }
+
+        button {
+            padding: 8px 16px;
+            border-radius: 5px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+
+        #vysledok {
+            margin-top: 30px;
+            font-size: 20px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌤 Weather App</h1>
+
+    <input id="mesto" type="text" placeholder="Zadaj mesto..." />
+    <button id="hladatBtn">Hľadať</button>
+
+    <div id="vysledok"></div>
+
+    <script type="module" src="main.ts"></script>
+</body>
+</html>
